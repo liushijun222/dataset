@@ -1,0 +1,8 @@
+AUAIR
+1. https://aistudio.baidu.com/datasetdetail/186096/1
+
+Visdrone2019
+2. https://aistudio.baidu.com/datasetdetail/8923
+
+UAVDT
+3. https://aistudio.baidu.com/datasetdetail/261267
